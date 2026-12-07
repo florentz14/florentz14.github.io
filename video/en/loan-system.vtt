@@ -9,8 +9,8 @@ Every loan gets an exact schedule: interest, installment and due date, paid or p
 00:00:08.400 --> 00:00:12.905
 Each payment posts its own journal entry: cash, principal and interest.
 
-00:00:12.900 --> 00:00:16.522
-And every morning, the collection round, sorted by days overdue.
+00:00:12.900 --> 00:00:15.919
+And collections: overdue loans, grouped by days late.
 
 00:00:17.400 --> 00:00:20.047
 FirenZei Code. More at firenzei.com.
