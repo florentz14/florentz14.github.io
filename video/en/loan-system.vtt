@@ -3,8 +3,8 @@ WEBVTT
 00:00:00.400 --> 00:00:02.397
 Loan System, by FirenZei Code.
 
-00:00:02.900 --> 00:00:08.008
-Every loan gets an exact schedule: interest, instalment and due date, paid or pending.
+00:00:02.900 --> 00:00:07.823
+Every loan gets an exact schedule: interest, installment and due date, paid or pending.
 
 00:00:08.400 --> 00:00:12.905
 Each payment posts its own journal entry: cash, principal and interest.
@@ -12,5 +12,5 @@ Each payment posts its own journal entry: cash, principal and interest.
 00:00:12.900 --> 00:00:16.522
 And every morning, the collection round, sorted by days overdue.
 
-00:00:17.400 --> 00:00:20.790
-FirenZei Code. Software for lenders, churches and shops.
+00:00:17.400 --> 00:00:20.047
+FirenZei Code. More at firenzei.com.
