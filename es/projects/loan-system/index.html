@@ -78,6 +78,15 @@
 <li><strong>El control de dos personas es opcional:</strong> un prestamista pequeño puede aprobar solo, y uno más grande puede exigir una segunda persona.</li>
 <li><strong>Lo fiscal llega apagado:</strong> el ITBIS y los comprobantes fiscales electrónicos (e-CF) están hechos, pero quedan apagados hasta que un contador confirme su tratamiento.</li>
 </ul>
+<h2 id="seguridad">Seguridad</h2>
+<ul>
+<li>Los registros de cada empresa están en su propio esquema de base de datos, elegido por el nombre del host; el host de la plataforma sin empresa no sirve datos de ninguna.</li>
+<li>El inicio de sesión puede exigir un segundo factor con código temporal, y las peticiones tienen límite de frecuencia.</li>
+<li>Los asientos contabilizados y el registro de auditoría solo admiten agregar, y lo impone la base de datos con triggers, no solo la aplicación.</li>
+<li>Las dependencias se revisan contra vulnerabilidades conocidas y un detector de secretos corre antes de cada commit.</li>
+</ul>
+<h2 id="pruebas">Pruebas</h2>
+<p>Unos 280 archivos de pruebas del backend cubren el motor del dinero, la contabilidad y el aislamiento entre empresas, y unas 20 pruebas de navegador recorren las pantallas principales. Cada cambio se verifica en local antes de integrarlo.</p>
 <h2 id="verificación-y-límites">Verificación y límites</h2>
 <p>Este resumen sale de la documentación y la tabla de estado del propio proyecto. Los tratamientos contables están marcados como provisionales hasta que un contador los confirme, y los proveedores de pago en línea necesitan credenciales reales. Aquí no aparecen datos de clientes; todas las cifras del sitio son inventadas.</p>
 <h2 id="aprendizaje">Aprendizaje</h2>

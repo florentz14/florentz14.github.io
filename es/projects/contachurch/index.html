@@ -78,6 +78,15 @@
 <li><strong>La historia por encima del estado actual:</strong> la membresía guarda cada cambio con su fecha, así que un conteo de una fecha pasada usa la historia, no el estado de hoy.</li>
 <li><strong>Los números de identidad, cifrados en reposo.</strong></li>
 </ul>
+<h2 id="seguridad">Seguridad</h2>
+<ul>
+<li>El inicio de sesión puede exigir un segundo factor con código temporal, se registran los dispositivos y las peticiones tienen límite de frecuencia, también en las páginas públicas.</li>
+<li>Los cambios quedan auditados y los números de identidad se guardan cifrados.</li>
+<li>Un asiento contabilizado se anula con un asiento de reverso con la misma fecha del original, así los saldos cuadran en cualquier fecha.</li>
+<li>Las dependencias se revisan contra vulnerabilidades conocidas.</li>
+</ul>
+<h2 id="pruebas">Pruebas</h2>
+<p>Unos 250 archivos de pruebas del backend, unos 180 de pruebas unitarias del frontend y unos 150 de pruebas de navegador.</p>
 <h2 id="verificación-y-límites">Verificación y límites</h2>
 <p>Este resumen sale de la documentación del propio proyecto, que califica cada módulo como hecho, parcial o solo modelo de datos. Las constancias de donación con NCF esperan la confirmación de un contador. Aquí no aparecen datos de iglesias ni de miembros; todas las cifras del sitio son inventadas.</p>
 <h2 id="aprendizaje">Aprendizaje</h2>

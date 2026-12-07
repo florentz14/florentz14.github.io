@@ -78,6 +78,15 @@
 <li><strong>Two-person control is optional:</strong> a small lender can approve alone, while a larger one can require a second person for approvals.</li>
 <li><strong>Fiscal features ship switched off:</strong> ITBIS and electronic fiscal receipts (e-CF) are built but stay off until an accountant confirms the treatment.</li>
 </ul>
+<h2 id="security">Security</h2>
+<ul>
+<li>Each company’s records sit in its own database schema, chosen from the host name; the bare platform host serves no company data.</li>
+<li>Sign-in can require a second factor with a time-based code, and requests are rate-limited.</li>
+<li>Posted journal entries and the audit log are append-only, enforced by database triggers, not only by the application.</li>
+<li>Dependencies are audited for known vulnerabilities, and a secret scanner runs before each commit.</li>
+</ul>
+<h2 id="testing">Testing</h2>
+<p>About 280 backend test files cover the money engine, the ledger and the isolation between companies, and about 20 browser tests walk through the main screens. Each change is checked locally before it is merged.</p>
 <h2 id="verification-and-limits">Verification and limits</h2>
 <p>This summary comes from the project’s own documentation and status table. Accounting treatments are marked provisional until an accountant confirms them, and online payment providers need real credentials. No customer data appears here; every figure on this site is invented.</p>
 <h2 id="lesson">Lesson</h2>

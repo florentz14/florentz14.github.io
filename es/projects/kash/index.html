@@ -78,6 +78,15 @@
 <li><strong>Varias empresas por instalación</strong>, con roles, segundo factor, auditoría de cambios y una cadena de huellas sobre los periodos cerrados.</li>
 <li><strong>Credenciales por empresa:</strong> el correo, los SMS y WhatsApp son de cada empresa y se guardan cifrados.</li>
 </ul>
+<h2 id="seguridad">Seguridad</h2>
+<ul>
+<li>El inicio de sesión puede exigir un segundo factor con código temporal, se registran los dispositivos y las peticiones tienen límite de frecuencia.</li>
+<li>Los cambios quedan auditados y, al cerrar un período, sus asientos se sellan en una cadena de huellas, así que un cambio hecho directamente en la base de datos se nota.</li>
+<li>Un asiento contabilizado se anula con un asiento de reverso, nunca se borra.</li>
+<li>Las dependencias del backend y del frontend se revisan contra vulnerabilidades conocidas.</li>
+</ul>
+<h2 id="pruebas">Pruebas</h2>
+<p>Unos 140 archivos de pruebas del backend, unos 100 de pruebas unitarias del frontend y unos 80 de pruebas de navegador. Las verificaciones también confirman que no falte ninguna migración y que cada pantalla esté traducida.</p>
 <h2 id="verificación-y-límites">Verificación y límites</h2>
 <p>Este resumen sale de la documentación del propio proyecto, que califica cada capacidad como sólida, básica o faltante. La certificación del flujo de e-CF ante la DGII todavía está pendiente. Aquí no aparecen datos de clientes; todas las cifras del sitio son inventadas.</p>
 <h2 id="aprendizaje">Aprendizaje</h2>

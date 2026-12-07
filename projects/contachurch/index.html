@@ -78,6 +78,15 @@
 <li><strong>History over current state:</strong> membership keeps every change with its date, so a headcount for a past date uses the history, not today’s status.</li>
 <li><strong>Identity numbers encrypted at rest.</strong></li>
 </ul>
+<h2 id="security">Security</h2>
+<ul>
+<li>Sign-in can require a second factor with a time-based code, devices are tracked, and requests are rate-limited, including the public pages.</li>
+<li>Changes are audited, and identity numbers are encrypted at rest.</li>
+<li>A posted entry is undone with a reversing entry dated like the original, so balances stay right for every date.</li>
+<li>Dependencies are audited for known vulnerabilities.</li>
+</ul>
+<h2 id="testing">Testing</h2>
+<p>About 250 backend test files, about 180 front-end unit test files and about 150 browser test files.</p>
 <h2 id="verification-and-limits">Verification and limits</h2>
 <p>This summary comes from the project’s own documentation, which rates each module as done, partial or data model only. Donation receipts with NCF wait for an accountant’s confirmation. No church or member data appears here; every figure on this site is invented.</p>
 <h2 id="lesson">Lesson</h2>
